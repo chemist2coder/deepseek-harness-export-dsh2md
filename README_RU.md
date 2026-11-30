@@ -1,6 +1,6 @@
 # DSH2MD — экспорт чатов DeepSeek Harness в Markdown
 
-[English version](README_EN.md)
+[English version](README.md)
 
 DSH2MD — лёгкая десктопная утилита для экспорта чатов
 [DeepSeek Harness](https://github.com/deepseek-ai/DeepSeek-Harness) в чистый
