@@ -1,1 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.spec
 
+# Build artifacts
+build/
+dist/
+
+# Runtime configuration
+DSH2MD_config.json
+
+# OS
+.DS_Store
+Thumbs.db
