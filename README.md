@@ -23,6 +23,12 @@ locally and does not transmit any data to third-party services.
 - **Local-first** — reads `.zstd` session logs directly from disk; no data
   leaves the machine.
 
+## Screenshots
+
+![Main window — Russian](screenshots/main_ru.png)
+
+![Main window — English](screenshots/main_en.png)
+
 ## How DSH2MD differs from other tools
 
 Several DeepSeek Harness plugins already export sessions to Markdown (for
